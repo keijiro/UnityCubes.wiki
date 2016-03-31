@@ -3,7 +3,7 @@
 - Mac を起動する。
 - プロジェクターを接続する。
 - ディスプレイのミラーモードをオフにする。ミラーモードは ⌘+F1 でトグルします。
-- UnityCubes.mad をダブルクリックで開く。
+- UnityCubes.mad をダブルクリックで開く。MadMapper が自動的に起動します。
 - MadMapper をフルスクリーンモードにする（メニューの “Output” から “Full Screen Mode” を選択）。
 - UnityCubes （Unity ロゴがアイコンのアプリ）を起動する。
 
@@ -27,7 +27,7 @@ MadMapper からプロジェクションされる Unity ロゴの位置と、実
 
 ![Adjusting](http://keijiro.github.io/EdixDemo/adjusting2.jpg)
 
-最後に、Media Input タブで “Syphon” の “Unity - Main Camera” を選択します。これで Unity の画面のプロジェクションが始まるはずです。
+最後に、Media Input タブで “Syphon” の “UnityCubes - Main Camera” を選択します。これで Unity の画面のプロジェクションが始まるはずです。
 
 ![Change Input](http://keijiro.github.io/EdixDemo/camera.png)
 
