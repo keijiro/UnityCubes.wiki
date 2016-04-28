@@ -82,6 +82,14 @@ Mac にプロジェクターを接続します。プロジェクター側の画�
 
 次に MadMapper をフルスクリーンモードにします。メニューの “Output” から “Full Screen Mode” を選択します。
 
+![screenshot](Images/prj-config1.png)
+
+すると、プロジェクター側の画面が真っ暗になるはずです。プロジェクター側ではなく MacBook 側が真っ暗になった場合、出力先として正しいプロジェクターが選択されていない可能性があります。”Outputs” タブで “Main Projector” を選択したあと、“Output Destination” で正しい出力先がアサインされているかどうか確かめてください。
+
+![screenshot](Images/prj-config2.png)
+
+## MadMapper の調整
+
 MadMapper からプロジェクションされる Unity ロゴの位置と、実際の看板に描かれている Unity ロゴの位置を、ぴったりと一致させる必要があります。この操作は MadMapper 上で行います。
 
 まず、Media Input タブ（左端のタブ）で “Images” の “Logo” を選択します。
