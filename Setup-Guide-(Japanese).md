@@ -1,3 +1,59 @@
+## MadMapper のインストール
+
+まずは MadMapper の Your Space ページを開きます。
+
+http://www.madmapper.com/yourspace/
+
+![screenshot](Images/mm-yourspace1.png)
+
+上のボックスにシリアルナンバーを入力して Submit します。するとダウンロードページが開きます。
+
+![screenshot](Images/mm-yourspace2.png)
+
+UTJ で所有している MadMapper のライセンスは 1.x 時代のものであるため、少し古めのバージョンを使う必要があります。”Older Versions” の中から ”Download MadMapper 1.7.3” のリンクをクリックしてダウンロードします。
+
+ダウンロードした dmg ファイルをダブルクリックすると、こいつをアプリケーションフォルダへ放り込め、みたいな意図のウインドウが開くので、指示通りに放り込みます。
+
+![screenshot](Images/mm-install1.png)
+
+インストールは完了です。アプリケーションフォルダから MadMapper を実行します。
+
+![screenshot](Images/mm-install2.png)
+
+するとアクティベーションのためのオーソライズダイアログが開きます。
+
+![screenshot](Images/mm-launch1.png)
+
+シリアルナンバーを入力するとアクティベーション完了です。MadMapper が起動するはずです。
+
+![screenshot](Images/mm-launch2.png)
+
+## UnityCubes のインストール
+
+下記の releases ページから UnityCubes.dmg をダウンロードします。
+
+https://github.com/keijiro/UnityCubes/releases
+
+![screenshot](Images/uc-download.png)
+
+dmg ファイルをダブルクリックして開くと、中に３つのファイルがあります。これをどこか適当なところ（デスクトップなど）へコピーします。
+
+![screenshot](Images/uc-install.png)
+
+ためしに UnityCubes をダブルクリックして起動してみてください。もしかすると、開発元が不明なので開きたくないです、みたいな意図のダイアログが表示されて阻止されるかもしれません。
+
+![screenshot](Images/uc-open1.png)
+
+これが表示された場合は、UnityCubes を右クリックして、その中から「開く」(Open) を実行します。
+
+![screenshot](Images/uc-open2.png)
+
+すると、開発元が不明だけど開いていいか？みたいな意図のダイアログが表示されるので、「開く」を選択します。
+
+![screenshot](Images/uc-open3.png)
+
+この作業は最初の１回だけ行っておけば、次からはダブルクリックだけで起動できるようになります。
+
 ## 起動
 
 - Mac を起動する。
