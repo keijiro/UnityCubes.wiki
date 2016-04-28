@@ -1,3 +1,25 @@
+## Mac の基本設定
+
+長時間放置した際にスリープに入ってしまうのを防ぐ設定をしておく必要があります。アプリケーションフォルダからシステム環境設定を開きます。
+
+![screenshot](Images/sys-config1.png)
+
+省エネルギー設定の項目を開きます。
+
+![screenshot](Images/sys-config2.png)
+
+ダイアログの内容は機種毎に微妙に異なりますが、スリープ時間を設定するスライダーを右端へ引っ張っておけば、なんとかなると思います。
+
+![screenshot](Images/sys-config3.png)
+
+戻るボタンを押して１段戻り、次はスクリーンセーバーの項目を開きます。
+
+![screenshot](Images/sys-config4.png)
+
+開始までの時間を「開始しない」に変更します。
+
+![screenshot](Images/sys-config5.png)
+
 ## MadMapper のインストール
 
 まずは MadMapper の Your Space ページを開きます。
